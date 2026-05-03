@@ -1,0 +1,485 @@
+[
+  {
+    "timestamp": "2026-05-01T15:01:23.255236Z",
+    "model": "linear",
+    "input": {
+      "area": 2200,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 2,
+      "parking": 1,
+      "location": "suburban",
+      "furnishing status": "semi-furnished"
+    },
+    "result": {
+      "model_name": "Linear Regression",
+      "predicted_price": 645545.99,
+      "price_segment": null,
+      "model_accuracy": 87.92
+    }
+  },
+  {
+    "timestamp": "2026-05-01T15:01:24.359816Z",
+    "model": "linear",
+    "input": {
+      "area": 2200,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 2,
+      "parking": 1,
+      "location": "suburban",
+      "furnishing status": "semi-furnished"
+    },
+    "result": {
+      "model_name": "Linear Regression",
+      "predicted_price": 645545.99,
+      "price_segment": null,
+      "model_accuracy": 87.92
+    }
+  },
+  {
+    "timestamp": "2026-05-01T15:03:29.980259Z",
+    "model": "linear",
+    "input": {
+      "area": 2200,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 2,
+      "parking": 1,
+      "location": "suburban",
+      "furnishing status": "semi-furnished"
+    },
+    "result": {
+      "model_name": "Linear Regression",
+      "predicted_price": 645545.99,
+      "price_segment": null,
+      "model_accuracy": 87.92
+    }
+  },
+  {
+    "timestamp": "2026-05-01T15:03:32.123519Z",
+    "model": "randomforest",
+    "input": {
+      "area": 2200,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 2,
+      "parking": 1,
+      "location": "suburban",
+      "furnishing status": "semi-furnished"
+    },
+    "result": {
+      "model_name": "Random Forest Regressor",
+      "predicted_price": 670072.16,
+      "price_segment": null,
+      "model_accuracy": 89.58
+    }
+  },
+  {
+    "timestamp": "2026-05-01T15:58:59.605091Z",
+    "model": "linear",
+    "input": {
+      "area": 2200,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 2,
+      "parking": 0,
+      "location": "suburban",
+      "furnishing status": "semi-furnished"
+    },
+    "result": {
+      "model_name": "Linear Regression",
+      "predicted_price": 633120.08,
+      "price_segment": null,
+      "model_accuracy": 87.92
+    }
+  },
+  {
+    "timestamp": "2026-05-01T15:58:59.775066Z",
+    "model": "linear",
+    "input": {
+      "area": 2200,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 2,
+      "parking": 0,
+      "location": "suburban",
+      "furnishing status": "semi-furnished"
+    },
+    "result": {
+      "model_name": "Linear Regression",
+      "predicted_price": 633120.08,
+      "price_segment": null,
+      "model_accuracy": 87.92
+    }
+  },
+  {
+    "timestamp": "2026-05-01T16:05:02.968971Z",
+    "model": "randomforest",
+    "input": {
+      "bedrooms": 3,
+      "location": "suburban",
+      "furnishing status": "semi-furnished",
+      "parking": 1,
+      "floors": 2,
+      "bathrooms": 2,
+      "area": 2200
+    },
+    "result": {
+      "model_name": "Random Forest Regressor",
+      "predicted_price": 55615989.65,
+      "predicted_price_inr": 55615989.65,
+      "price_segment": null,
+      "model_accuracy": 89.58,
+      "currency": "INR",
+      "currency_symbol": "\u20b9"
+    }
+  },
+  {
+    "timestamp": "2026-05-01T17:04:15.406215Z",
+    "model": "linear",
+    "input": {
+      "area": 2200,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 2,
+      "parking": 1,
+      "location": "suburban",
+      "furnishing status": "semi-furnished"
+    },
+    "result": {
+      "model_name": "Linear Regression",
+      "predicted_price": 53580316.95,
+      "predicted_price_inr": 53580316.95,
+      "price_segment": null,
+      "model_accuracy": 87.92,
+      "currency": "INR",
+      "currency_symbol": "\u20b9"
+    }
+  },
+  {
+    "timestamp": "2026-05-01T17:04:22.925111Z",
+    "model": "randomforest",
+    "input": {
+      "area": 2200,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 2,
+      "parking": 1,
+      "location": "suburban",
+      "furnishing status": "semi-furnished"
+    },
+    "result": {
+      "model_name": "Random Forest Regressor",
+      "predicted_price": 55615989.65,
+      "predicted_price_inr": 55615989.65,
+      "price_segment": null,
+      "model_accuracy": 89.58,
+      "currency": "INR",
+      "currency_symbol": "\u20b9"
+    }
+  },
+  {
+    "timestamp": "2026-05-01T17:13:49.776356Z",
+    "model": "all-models",
+    "input": {
+      "bedrooms": 3,
+      "location": "suburban",
+      "furnishing status": "semi-furnished",
+      "parking": 1,
+      "floors": 2,
+      "bathrooms": 2,
+      "area": 2200
+    },
+    "result": {
+      "model_name": "Random Forest Regressor",
+      "best_model_key": "randomforest",
+      "predicted_price": 55615989.65,
+      "predicted_price_inr": 55615989.65,
+      "price_segment": "low",
+      "model_accuracy": 89.58,
+      "currency": "INR",
+      "currency_symbol": "\u20b9",
+      "all_predictions": {
+        "linear": {
+          "model_name": "Linear Regression",
+          "predicted_price": 53580316.95,
+          "predicted_price_inr": 53580316.95,
+          "price_segment": null,
+          "model_accuracy": 87.92,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "logistic": {
+          "model_name": "Logistic Regression",
+          "predicted_price": null,
+          "price_segment": "low",
+          "model_accuracy": 90.83,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "decisiontree": {
+          "model_name": "Decision Tree Regressor",
+          "predicted_price": 58061854.86,
+          "predicted_price_inr": 58061854.86,
+          "price_segment": null,
+          "model_accuracy": 73.75,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "randomforest": {
+          "model_name": "Random Forest Regressor",
+          "predicted_price": 55615989.65,
+          "predicted_price_inr": 55615989.65,
+          "price_segment": null,
+          "model_accuracy": 89.58,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        }
+      }
+    }
+  },
+  {
+    "timestamp": "2026-05-01T17:14:49.644454Z",
+    "model": "all-models",
+    "input": {
+      "area": 2200,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 2,
+      "parking": 1,
+      "location": "suburban",
+      "furnishing status": "semi-furnished"
+    },
+    "result": {
+      "model_name": "Random Forest Regressor",
+      "best_model_key": "randomforest",
+      "predicted_price": 55615989.65,
+      "predicted_price_inr": 55615989.65,
+      "price_segment": "low",
+      "model_accuracy": 89.58,
+      "currency": "INR",
+      "currency_symbol": "\u20b9",
+      "all_predictions": {
+        "linear": {
+          "model_name": "Linear Regression",
+          "predicted_price": 53580316.95,
+          "predicted_price_inr": 53580316.95,
+          "price_segment": null,
+          "model_accuracy": 87.92,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "logistic": {
+          "model_name": "Logistic Regression",
+          "predicted_price": null,
+          "price_segment": "low",
+          "model_accuracy": 90.83,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "decisiontree": {
+          "model_name": "Decision Tree Regressor",
+          "predicted_price": 58061854.86,
+          "predicted_price_inr": 58061854.86,
+          "price_segment": null,
+          "model_accuracy": 73.75,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "randomforest": {
+          "model_name": "Random Forest Regressor",
+          "predicted_price": 55615989.65,
+          "predicted_price_inr": 55615989.65,
+          "price_segment": null,
+          "model_accuracy": 89.58,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        }
+      }
+    }
+  },
+  {
+    "timestamp": "2026-05-01T17:49:30.593170Z",
+    "model": "all-models",
+    "input": {
+      "area": 2200,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 2,
+      "parking": 1,
+      "location": "suburban",
+      "furnishing status": "furnished",
+      "yearBuilt": 2018
+    },
+    "result": {
+      "model_name": "Random Forest Regressor",
+      "best_model_key": "randomforest",
+      "predicted_price": 56660303.19,
+      "predicted_price_inr": 56660303.19,
+      "price_segment": "low",
+      "model_accuracy": 89.58,
+      "currency": "INR",
+      "currency_symbol": "\u20b9",
+      "all_predictions": {
+        "linear": {
+          "model_name": "Linear Regression",
+          "predicted_price": 56849167.81,
+          "predicted_price_inr": 56849167.81,
+          "price_segment": null,
+          "model_accuracy": 87.92,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "logistic": {
+          "model_name": "Logistic Regression",
+          "predicted_price": null,
+          "price_segment": "low",
+          "model_accuracy": 90.83,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "decisiontree": {
+          "model_name": "Decision Tree Regressor",
+          "predicted_price": 58061854.86,
+          "predicted_price_inr": 58061854.86,
+          "price_segment": null,
+          "model_accuracy": 73.75,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "randomforest": {
+          "model_name": "Random Forest Regressor",
+          "predicted_price": 56660303.19,
+          "predicted_price_inr": 56660303.19,
+          "price_segment": null,
+          "model_accuracy": 89.58,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        }
+      }
+    }
+  },
+  {
+    "timestamp": "2026-05-03T18:59:39.739508Z",
+    "model": "all-models",
+    "input": {
+      "area": 2200,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 2,
+      "parking": 1,
+      "location": "suburban",
+      "furnishing status": "semi-furnished",
+      "yearBuilt": 2016
+    },
+    "result": {
+      "model_name": "Random Forest Regressor",
+      "best_model_key": "randomforest",
+      "predicted_price": 55615989.65,
+      "predicted_price_inr": 55615989.65,
+      "price_segment": "low",
+      "model_accuracy": 89.58,
+      "currency": "INR",
+      "currency_symbol": "\u20b9",
+      "all_predictions": {
+        "linear": {
+          "model_name": "Linear Regression",
+          "predicted_price": 53580316.95,
+          "predicted_price_inr": 53580316.95,
+          "price_segment": null,
+          "model_accuracy": 87.92,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "logistic": {
+          "model_name": "Logistic Regression",
+          "predicted_price": null,
+          "price_segment": "low",
+          "model_accuracy": 90.83,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "decisiontree": {
+          "model_name": "Decision Tree Regressor",
+          "predicted_price": 58061854.86,
+          "predicted_price_inr": 58061854.86,
+          "price_segment": null,
+          "model_accuracy": 73.75,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "randomforest": {
+          "model_name": "Random Forest Regressor",
+          "predicted_price": 55615989.65,
+          "predicted_price_inr": 55615989.65,
+          "price_segment": null,
+          "model_accuracy": 89.58,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        }
+      }
+    }
+  },
+  {
+    "timestamp": "2026-05-03T19:02:07.069599Z",
+    "model": "all-models",
+    "input": {
+      "area": 2200,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floors": 2,
+      "parking": 1,
+      "location": "suburban",
+      "furnishing status": "semi-furnished",
+      "yearBuilt": 2016
+    },
+    "result": {
+      "model_name": "Random Forest Regressor",
+      "best_model_key": "randomforest",
+      "predicted_price": 55615989.65,
+      "predicted_price_inr": 55615989.65,
+      "price_segment": "low",
+      "model_accuracy": 89.58,
+      "currency": "INR",
+      "currency_symbol": "\u20b9",
+      "all_predictions": {
+        "linear": {
+          "model_name": "Linear Regression",
+          "predicted_price": 53580316.95,
+          "predicted_price_inr": 53580316.95,
+          "price_segment": null,
+          "model_accuracy": 87.92,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "logistic": {
+          "model_name": "Logistic Regression",
+          "predicted_price": null,
+          "price_segment": "low",
+          "model_accuracy": 90.83,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "decisiontree": {
+          "model_name": "Decision Tree Regressor",
+          "predicted_price": 58061854.86,
+          "predicted_price_inr": 58061854.86,
+          "price_segment": null,
+          "model_accuracy": 73.75,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        },
+        "randomforest": {
+          "model_name": "Random Forest Regressor",
+          "predicted_price": 55615989.65,
+          "predicted_price_inr": 55615989.65,
+          "price_segment": null,
+          "model_accuracy": 89.58,
+          "currency": "INR",
+          "currency_symbol": "\u20b9"
+        }
+      }
+    }
+  }
+]

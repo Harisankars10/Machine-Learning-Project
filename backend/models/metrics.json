@@ -1,0 +1,69 @@
+{
+  "metrics": {
+    "linear": {
+      "model": "Linear Regression",
+      "mae": 35412.3422,
+      "mse": 2115318682.6461,
+      "rmse": 45992.5938,
+      "r2": 0.9657,
+      "accuracy": 87.92
+    },
+    "logistic": {
+      "model": "Logistic Regression",
+      "accuracy": 90.83,
+      "mae": null,
+      "mse": null,
+      "rmse": null,
+      "r2": null
+    },
+    "decisiontree": {
+      "model": "Decision Tree Regressor",
+      "mae": 62353.8774,
+      "mse": 6359134573.7556,
+      "rmse": 79744.1821,
+      "r2": 0.897,
+      "accuracy": 73.75
+    },
+    "randomforest": {
+      "model": "Random Forest Regressor",
+      "mae": 40183.6988,
+      "mse": 2564514397.2049,
+      "rmse": 50641.0347,
+      "r2": 0.9585,
+      "accuracy": 89.58
+    }
+  },
+  "feature_importance": {
+    "area": 0.88319,
+    "bedrooms": 0.05489,
+    "bathrooms": 0.01331,
+    "floors": 0.00529,
+    "parking": 0.00504,
+    "location": 0.02686,
+    "furnishing status": 0.01141
+  },
+  "insights": {
+    "best_model": "linear",
+    "recommendation": "Random Forest is recommended for production predictions.",
+    "top_feature": "area",
+    "price_segments": {
+      "0": "low",
+      "1": "medium",
+      "2": "high"
+    }
+  },
+  "encoders": {
+    "location": [
+      "downtown",
+      "lakeview",
+      "rural",
+      "suburban",
+      "uptown"
+    ],
+    "furnishing status": [
+      "furnished",
+      "semi-furnished",
+      "unfurnished"
+    ]
+  }
+}

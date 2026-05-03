@@ -1,0 +1,22 @@
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# Frontend build and dependencies
+node_modules/
+dist/
+
+# Logs
+*.log
